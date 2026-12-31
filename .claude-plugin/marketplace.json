@@ -1,0 +1,5 @@
+{
+  "name": "fondo-biblioteca",
+  "owner": { "name": "pishuleitor" },
+  "plugins": [{ "name": "fondo-biblioteca", "source": "./" }]
+}
