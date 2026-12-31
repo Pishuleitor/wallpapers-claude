@@ -7,7 +7,7 @@ Un mod para la pestaña Code de la app de escritorio de Claude: permite utilizar
 En la terminal, dentro de una sesión de Claude Code:
 
 ```
-/plugin install fondo-biblioteca --marketplace pishuleitor/fondo-biblioteca
+/plugin install fondo-biblioteca --marketplace Pishuleitor/wallpapers-claude
 ```
 
 Responde `y` para agregar el marketplace y luego elige dónde instalarlo (con Enter queda para tu usuario).
@@ -15,10 +15,10 @@ Responde `y` para agregar el marketplace y luego elige dónde instalarlo (con En
 Desde la línea de comandos:
 
 ```
-claude plugin install fondo-biblioteca --marketplace pishuleitor/fondo-biblioteca
+claude plugin install fondo-biblioteca --marketplace Pishuleitor/wallpapers-claude
 ```
 
-En la app de escritorio, donde `/plugin` no funciona: haz clic en **+** junto al cuadro de mensaje, luego en **Plugins**, después en **Add marketplace** con `pishuleitor/fondo-biblioteca` y por último en **Add plugin**.
+En la app de escritorio, donde `/plugin` no funciona: haz clic en **+** junto al cuadro de mensaje, luego en **Plugins**, después en **Add marketplace** con `Pishuleitor/wallpapers-claude` y por último en **Add plugin**.
 
 ## Usar
 

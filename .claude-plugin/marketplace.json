@@ -1,5 +1,5 @@
 {
-  "name": "fondo-biblioteca",
+  "name": "wallpapers-claude",
   "owner": { "name": "pishuleitor" },
   "plugins": [{ "name": "fondo-biblioteca", "source": "./" }]
 }
