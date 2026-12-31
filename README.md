@@ -1,6 +1,6 @@
-# Fondo biblioteca
+# Fondos-claude
 
-Un mod para la pestaña Code de la app de escritorio de Claude: pone detrás de la conversación una biblioteca cálida, con libreros de madera y lámparas que brillan suave. El centro, donde va el texto, es más oscuro para que se lea bien, y cada mensaje lleva su propio fondo oscuro.
+Un mod para la pestaña Code de la app de escritorio de Claude: permite utilizar fondos personalizados de distintos tipos, animados y no animados, se iran agregando fondos con el tiempo
 
 ## Instalar
 
