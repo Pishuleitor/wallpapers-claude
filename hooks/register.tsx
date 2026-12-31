@@ -36,7 +36,7 @@ function tema(fondo: string): ThemeSetArgs {
   if (fondo === 'ninguno') {
     return base
   }
-  return { ...base, backdrop: { scene: fondo, glass: { blur: 4, tint: '#140c07', opacity: 0.4 } } }
+  return { ...base, backdrop: { scene: fondo, glass: { blur: 0, tint: '#140c07', opacity: 0.4 } } }
 }
 
 async function aplicar($: EngineInterface, fondo: string) {

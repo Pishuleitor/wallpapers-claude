@@ -1,6 +1,8 @@
 // Aquí viven los fondos. Para agregar uno nuevo, añade otra entrada a FONDOS
 // con un nombre y un dibujo SVG (solo vectores: nada de fotos incrustadas).
 
+import { SCENE as TREN } from './escena-tren.js'
+
 // Números "al azar" pero siempre iguales, para que los libros no cambien.
 function azar(semilla: number) {
   let s = semilla
@@ -89,6 +91,11 @@ ${lampara(1300, 110, 'luz2')}
 // Se dibujan una sola vez al cargar, para que sea liviano.
 export const FONDOS: Record<string, { descripcion: string; svg: string }> = {
   biblioteca: { descripcion: 'Biblioteca cálida con lámparas', svg: biblioteca() },
+  // "Night Train" de ClaudeFolio (licencia MIT, ver escena-tren.js).
+  tren: {
+    descripcion: 'Vagón de tren de noche mirando pasar la ciudad bajo la lluvia, con té sobre la repisa',
+    svg: TREN,
+  },
 }
 
 export const FONDO_INICIAL = 'biblioteca'
